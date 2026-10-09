@@ -1,6 +1,6 @@
 # A Comparative Analysis of Traditional Machine Learning, Neural Networks, and Transformers for Multi-Class Text Classification
 
-A reproducible empirical study comparing three families of NLP models — classical machine learning, recurrent neural networks, and pre-trained transformers — on a 10-class Question/Answer text classification task. The project benchmarks 25 experiments end-to-end across model families, input representations, and optimisation strategies, and reports performance, training cost, and architectural compatibility findings.
+A reproducible empirical study comparing three families of NLP models (classical machine learning, recurrent neural networks, and pre-trained transformers) on a 10-class Question/Answer text classification task. The project benchmarks 25 experiments end-to-end across model families, input representations, and optimisation strategies, and reports performance, training cost, and architectural compatibility findings.
 
 ## Table of Contents
 
@@ -29,7 +29,7 @@ The study evaluates how the choice of input representation (Bag-of-Words, TF-IDF
 
 ## Dataset
 
-**Question Answer Classification Dataset** — a 10-class corpus of question/answer text pairs.
+**Question Answer Classification Dataset**: a 10-class corpus of question/answer text pairs.
 
 | Statistic | Value |
 | --- | --- |
@@ -97,11 +97,11 @@ DNNs with sparse BoW/TF-IDF inputs were intentionally excluded due to a document
 
 | Family | Best model | Representation | Accuracy | F1-macro | Parameters | Training time |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
-| Traditional ML | Logistic Regression | TF-IDF | 0.696 | 0.694 | — | 11.2 min |
+| Traditional ML | Logistic Regression | TF-IDF | 0.696 | 0.694 | n/a | 11.2 min |
 | Neural Network | Bidirectional LSTM | GloVe | 0.689 | 0.684 | 633,866 | 3.3 min |
 | Transformer | BERT-base-uncased | Subword | 0.746 | **0.742** | 109.5 M | 116.8 min |
 
-### Traditional ML — complete results
+### Traditional ML: complete results
 
 | Model | Representation | Accuracy | F1-macro | Training time |
 | --- | --- | ---: | ---: | ---: |
@@ -112,7 +112,7 @@ DNNs with sparse BoW/TF-IDF inputs were intentionally excluded due to a document
 | Random Forest | BoW | 0.617 | 0.608 | 169.5 min |
 | Random Forest | TF-IDF | 0.616 | 0.608 | 186.9 min |
 
-### Neural networks — complete results
+### Neural networks: complete results
 
 | Architecture | Embedding | Accuracy | F1-macro | Parameters |
 | --- | --- | ---: | ---: | ---: |
@@ -131,7 +131,7 @@ DNNs with sparse BoW/TF-IDF inputs were intentionally excluded due to a document
 | Bidirectional SimpleRNN | Word2Vec | 0.590 | 0.583 | 160,778 |
 | SimpleRNN | Word2Vec | 0.588 | 0.582 | 226,314 |
 
-### Transformers — complete results
+### Transformers: complete results
 
 | Model | Accuracy | F1-macro | Parameters | Training time |
 | --- | ---: | ---: | ---: | ---: |
@@ -139,7 +139,7 @@ DNNs with sparse BoW/TF-IDF inputs were intentionally excluded due to a document
 | RoBERTa-base | 0.741 | 0.738 | 124.7 M | 124.3 min |
 | DistilBERT-base-uncased | 0.740 | 0.736 | 67.0 M | 41.7 min |
 
-Raw per-experiment metrics — including confusion matrices, classification reports, hyperparameters, and GPU memory traces — are persisted to [comprehensive_experimental_data_20250908_173940.json](comprehensive_experimental_data_20250908_173940.json). Summary tables for each suite are exported as `traditional_ml_results_table.xls`, `neural_network_results_table.xls`, and `transformer_results_table.xls`.
+Raw per-experiment metrics, including confusion matrices, classification reports, hyperparameters, and GPU memory traces, are persisted to [comprehensive_experimental_data_20250908_173940.json](comprehensive_experimental_data_20250908_173940.json). Summary tables for each suite are exported as `traditional_ml_results_table.xls`, `neural_network_results_table.xls`, and `transformer_results_table.xls`.
 
 ## Key Findings
 
@@ -154,8 +154,8 @@ Raw per-experiment metrics — including confusion matrices, classification repo
 
 ```
 .
-├── GroupNo08_24341256_22101497_21301538.ipynb   # Full experimental pipeline
-├── GroupNo08_24341256_22101497_21301538.pdf     # IEEE-format paper write-up
+├── comparative_analysis.ipynb   # Full experimental pipeline
+├── paper.pdf                    # IEEE-format paper write-up
 ├── comprehensive_experimental_data_20250908_173940.json  # Raw experimental data
 ├── traditional_ml_results_table.xls             # Traditional ML summary
 ├── neural_network_results_table.xls             # Neural network summary
@@ -194,7 +194,7 @@ The first notebook cell performs an adaptive installation pass and tolerates mis
 Open the notebook in Jupyter or VS Code and execute cells sequentially:
 
 ```bash
-jupyter notebook GroupNo08_24341256_22101497_21301538.ipynb
+jupyter notebook comparative_analysis.ipynb
 ```
 
 Each suite (traditional ML, neural networks, transformers) is independent. The configuration cell exposes `sample_ratio`, `use_full_dataset`, `num_epochs`, and other parameters for trading off run time against fidelity.
@@ -218,13 +218,7 @@ Optimisations applied during training include sparse matrix operations for class
 
 ## Authors
 
-GroupNo08 — Course project.
-
-| Student ID |
-| --- |
-| 24341256 |
-| 22101497 |
-| 21301538 |
+Aksan Gony Alif, Maisha Iffat Chowdhury and Nuzhat Rahman, Department of Computer Science and Engineering, BRAC University. Course project.
 
 ## License
 
