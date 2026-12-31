@@ -155,7 +155,7 @@ Raw per-experiment metrics, including confusion matrices, classification reports
 ```
 .
 ├── comparative_analysis.ipynb   # Full experimental pipeline
-├── paper.pdf                    # IEEE-format paper write-up
+├── paper.pdf                    # IEEE-format report
 ├── comprehensive_experimental_data_20250908_173940.json  # Raw experimental data
 ├── traditional_ml_results_table.xls             # Traditional ML summary
 ├── neural_network_results_table.xls             # Neural network summary
@@ -222,4 +222,4 @@ Aksan Gony Alif, Maisha Iffat Chowdhury and Nuzhat Rahman, Department of Compute
 
 ## License
 
-This repository is released for academic and educational purposes. Please cite the accompanying paper (see the included PDF) if you use any of the experimental data or methodology.
+This repository is released for academic and educational purposes. Please cite the accompanying report (see the included PDF) if you use any of the experimental data or methodology.
