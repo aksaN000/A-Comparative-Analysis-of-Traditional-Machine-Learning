@@ -93,7 +93,7 @@ DNNs with sparse BoW/TF-IDF inputs were intentionally excluded due to a document
 
 ## Results
 
-### Best model per family (test set)
+### Best model per family (validation set)
 
 | Family | Best model | Representation | Accuracy | F1-macro | Parameters | Training time |
 | --- | --- | --- | ---: | ---: | ---: | ---: |
