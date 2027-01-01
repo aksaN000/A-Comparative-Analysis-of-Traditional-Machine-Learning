@@ -41,7 +41,7 @@ The study evaluates how the choice of input representation (Bag-of-Words, TF-IDF
 | Class entropy | 3.32 |
 | Mean text length | 566 characters |
 | Mean word count | 97 words |
-| Development sample ratio | 2% stratified (scalable to full dataset) |
+| Samples used for the results | Full 279,999-sample training file, with 20% held out for validation (10% for transformers) |
 
 **Classes:** Business & Finance, Computers & Internet, Education & Reference, Entertainment & Music, Family & Relationships, Health, Politics & Government, Science & Mathematics, Society & Culture, Sports.
 
